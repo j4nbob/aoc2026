@@ -6,8 +6,6 @@
  algos are located in `src` and amish built. 
  `src/dayxxvisuals` contain ai generated bevy scenes for fun visual
 
-## Day 01
-
-### Dusty Shed but with Xmas Trees
+### Day 01 : Dusty Shed but with Xmas Trees
 
 [▶ Watch the Day 01 animation](https://github.com/user-attachments/assets/337ecd61-72b7-4fae-b94b-e0665782a0af)
