@@ -10,7 +10,7 @@ pub fn solve() {
 }
 
 fn part1() -> (i32, i32) {
-    let input = util::read_input("inputs/day01_part1.txt");
+    let input = util::read_input("inputs/day01/part1.txt");
     let numbers = util::parse_string_to_ints(&input);
     let mut apparatuses: HashMap<i32, i32> = HashMap::new();
     for number in numbers {
