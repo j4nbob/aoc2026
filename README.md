@@ -8,6 +8,4 @@
 
 ### Dusty Shed but with Xmas Trees
 
-<video src="mov/day01/day01_github.mp4" controls width="800">
-  <a href="mov/day01/day01_github.mp4">Watch the Day 01 animation</a>
-</video>
+[▶ Watch the Day 01 animation](https://github.com/j4nbob/aoc2026/blob/main/mov/day01/day01_github.mp4)
