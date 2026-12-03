@@ -1,6 +1,13 @@
 # 🎄 Advent of Code 2026
 
-> **Rust Edition** | j4nbob | December 2026
+> **Rust Edition with Bevy 3D Visuals** | j4nbob | December 2026
 
-Run the scaffold with `cargo run`. Add the day 01 inputs to
-`inputs/day01_part1.txt` and `inputs/day01_part2.txt`.
+ `cargo run` will do it. algos are located in src and amish built. src/dayxxvisuals contain ai generated bevy scenes for fun visual
+
+## Day 01
+
+### Dusty Shed but with Xmas Trees
+
+<video src="mov/day01/day01.mov" controls width="800">
+  <a href="mov/day01/day01.mov">Watch the Day 01 animation</a>
+</video>
