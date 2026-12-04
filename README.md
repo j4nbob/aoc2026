@@ -9,3 +9,7 @@
 ### Day 01 : Dusty Shed but with Xmas Trees
 
 [▶ Watch the Day 01 animation](https://github.com/user-attachments/assets/337ecd61-72b7-4fae-b94b-e0665782a0af)
+
+### Day 02 : Fulminating Farmland with Color Wreath
+
+Coming
