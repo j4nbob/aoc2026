@@ -11,7 +11,6 @@ pub enum Day01VisualEvent {
 
 static DAY01_EVENT_QUEUE: OnceLock<Mutex<VecDeque<Day01VisualEvent>>> = OnceLock::new();
 
-
 pub fn read_input(file_path: &str) -> String {
     fs::read_to_string(file_path).unwrap_or_else(|_| panic!("Failed to read file: {}", file_path))
 }
@@ -22,8 +21,6 @@ pub fn parse_string_to_ints(input: &str) -> Vec<i32> {
         .filter_map(|s| s.parse::<i32>().ok())
         .collect()
 }
-
-
 
 fn day01_queue() -> &'static Mutex<VecDeque<Day01VisualEvent>> {
     DAY01_EVENT_QUEUE.get_or_init(|| Mutex::new(VecDeque::new()))

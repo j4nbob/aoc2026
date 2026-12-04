@@ -10,12 +10,18 @@ pub fn solve() {
 }
 
 fn part1() -> (i32, i32) {
-    let input: String = util::read_input("inputs/day01/part1.txt");
+    let input: String = util::read_input("inputs/day01/part2.txt");
     let numbers = util::parse_string_to_ints(&input);
     let mut apparatuses: HashMap<i32, i32> = HashMap::new();
     for number in numbers {
-        let count: &mut i32 = apparatuses.entry(number).and_modify(|c| *c += 1).or_insert(1);
-        util::emit_day01_event(util::Day01VisualEvent::NumberCounted {value: number,count: *count});
+        let count: &mut i32 = apparatuses
+            .entry(number)
+            .and_modify(|c| *c += 1)
+            .or_insert(1);
+        util::emit_day01_event(util::Day01VisualEvent::NumberCounted {
+            value: number,
+            count: *count,
+        });
     }
 
     let mut key_counts: Vec<(i32, i32)> = apparatuses.into_iter().collect();
@@ -25,10 +31,18 @@ fn part1() -> (i32, i32) {
     }
 
     let first: i32 = key_counts[0].0 * key_counts[1].0 * key_counts[2].0;
-    util::emit_day01_event(util::Day01VisualEvent::HighlightTrees {values: [key_counts[0].0, key_counts[1].0, key_counts[2].0]});
+    util::emit_day01_event(util::Day01VisualEvent::HighlightTrees {
+        values: [key_counts[0].0, key_counts[1].0, key_counts[2].0],
+    });
 
     let len: usize = key_counts.len();
     let second = key_counts[len - 1].0 * key_counts[len - 2].0 * key_counts[len - 3].0;
-    util::emit_day01_event(util::Day01VisualEvent::LowlightTrees {values: [key_counts[len - 1].0, key_counts[len - 2].0, key_counts[len - 3].0]});
+    util::emit_day01_event(util::Day01VisualEvent::LowlightTrees {
+        values: [
+            key_counts[len - 1].0,
+            key_counts[len - 2].0,
+            key_counts[len - 3].0,
+        ],
+    });
     (first, second)
 }
