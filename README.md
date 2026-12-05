@@ -13,3 +13,6 @@
 ### Day 02 : Fulminating Farmland with Color Wreath
 
 [▶ Watch the Day 02 animation](https://github.com/user-attachments/assets/c7ce1118-f918-4f03-ba81-f9a91fe96cb0)
+
+### Day 03 : Foggy Forest
+

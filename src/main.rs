@@ -2,6 +2,8 @@ mod day01;
 mod day01visuals;
 mod day02;
 mod day02visuals;
+mod day03;
+mod day03visuals;
 mod util;
 
 fn main() {
@@ -11,8 +13,12 @@ fn main() {
         day01::solve();
         day01visuals::run();
     }
-    if true {
+    if false {
         day02::solve();
         day02visuals::run();
+    }
+    if true {
+        day03::solve();
+        day03visuals::run();
     }
 }
